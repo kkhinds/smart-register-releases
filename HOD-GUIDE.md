@@ -96,7 +96,7 @@ Below the totals is one card per instructor. Each card shows:
 - **Imported**: when you imported it.
 
 An **Out of date** tag means the file is more than 14 days old during
-term. Ask that instructor for a fresh one.
+the semester. Ask that instructor for a fresh one.
 
 ![The Overview tab with totals and one card per instructor. One card shows the Out of date tag.](docs/images/hod-5-overview.png)
 

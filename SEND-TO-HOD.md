@@ -86,7 +86,7 @@ one: choose **Replace**.
 
 The file is a snapshot of your register on the day you made it. Your HoD's
 app shows the date as **Register as of**, and marks it **Out of date**
-when it is more than 14 days old during term.
+when it is more than 14 days old during the semester.
 
 Send a fresh file whenever your HoD asks, and at the end of each semester
 once your marks are in. A new file replaces the old one on your HoD's side,
