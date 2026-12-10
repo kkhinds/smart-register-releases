@@ -147,33 +147,38 @@ Go to **Division › Reports** and click **Export mark sheets**.
 
 ![The Export Student Affairs mark sheets window. The semester is at the top, the instructors and classes are below, and the Export button is at the bottom.](docs/images/hod-9-mark-sheets.png)
 
-The app makes one PDF per class. The PDFs go in a folder named after the
-semester, with a folder per instructor inside it. A summary tells you how
+The app makes one PDF per class, named the way the office files them:
+course code, course name, class and academic year, for example
+`EWIR-1133, Wiring Regulations, EW-1, 2026-2027.pdf`. The PDFs go in a
+folder named after the semester, with a folder per instructor inside it. A summary tells you how
 many sheets were saved. Click **Open folder** to see them.
 
 ![The export summary: 18 of 18 sheets saved, with an Open folder button.](docs/images/hod-10-saved.png)
 
 ### What a mark sheet looks like
 
-Each sheet lists the class's students with these columns:
+The sheet follows the Division of Student Services form
+SJPI06042025-SA12A. It lists the class's students with these columns:
 
 - student number;
 - semester mark;
+- semester grade;
 - number of absences;
 - number of lates.
 
-It is signed twice at the bottom:
+It is signed on one line at the bottom:
 
-- **Head of Division**: your signature, from your Settings.
-- **Instructor's signature**: the instructor's own signature, from the
-  file they sent you.
+- **Instructor**: the instructor's own signature, from the file they sent
+  you.
+- **Sign as seen**: your signature, from your Settings, above the words
+  Head of Division.
 
-![A finished mark sheet for one class, signed on both lines at the bottom.](docs/images/hod-11-sample-sheet.png)
+![A finished mark sheet for one class, signed by the instructor and the Head of Division at the bottom.](docs/images/hod-11-sample-sheet.png)
 
-![Close-up of the two signature lines: Head of Division and Instructor's signature.](docs/images/hod-12-signatures.png)
+![Close-up of the signature line: Instructor, then Sign as seen for the Head of Division.](docs/images/hod-12-signatures.png)
 
-If your signature is missing, the export window warns you, and the Head of
-Division line comes out blank. Add it in **Settings › Instructor
+If your signature is missing, the export window warns you, and the Sign as
+seen line comes out blank. Add it in **Settings › Instructor
 signature**, then export again.
 
 If an instructor's line is blank, they had no signature saved when they
