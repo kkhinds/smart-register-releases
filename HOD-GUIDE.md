@@ -40,17 +40,26 @@ Scroll to **Instructor signature**. This is the signature printed on the
 
 ## 2. Import your instructors' registers
 
-Each instructor sends you one file ending in `.smartreg-share`, usually on
-Microsoft Teams. Their steps are in
+Each instructor uploads one file ending in `.smartreg-share` to the
+division's Teams folder. Their steps are in
 [Sending your register to your Head of Division](SEND-TO-HOD.md).
 
-### Save the files from Teams
+### Download the files from Teams
 
-In the Teams chat, hover over the file, click **...** (More options) and
-choose **Download**. It goes to your **Downloads** folder.
+1. In Microsoft Teams, open the **Electrical Engineering** team, then the
+   **Course Registers** channel.
+2. Click **Shared** (or **Files**) at the top of the channel.
+3. Open **!! Course Registers, Semester 1, 2026-2027**, then **Smart
+   Registers**.
+4. Tick the circle beside each file you want, or tick the box at the top
+   of the list to select them all.
+5. Click **Download**. The files go to your **Downloads** folder.
 
-Don't open the file from Teams; it can't show it. Save it, then import it
-into Smart Register.
+When you download several files at once, Teams puts them in a single
+`.zip` file. Right-click it, choose **Extract All**, then **Extract**.
+
+Don't open a `.smartreg-share` file from Teams, because Teams can't show
+it. Download it, then import it into Smart Register.
 
 ### Import them
 

@@ -1,7 +1,8 @@
 # Sending your register to your Head of Division
 
 **For instructors.** This guide shows how to save your register as one
-file and send it to your Head of Division (HoD) on Microsoft Teams. It
+file and upload it to the division's Microsoft Teams folder for your Head
+of Division (HoD). It
 takes about two minutes.
 
 Your HoD gets a read-only copy. They can see your classes, attendance
@@ -59,15 +60,28 @@ A message confirms the file was saved. Click **Open folder** to see it.
 Do not rename the file or change the `.smartreg-share` ending. Your HoD's
 app needs it as it is.
 
-## 4. Send the file on Microsoft Teams
+## 4. Upload the file to the division's Teams folder
 
-1. Open **Microsoft Teams** and go to your chat with your HoD.
-2. Click the **+** (or the paperclip) beside the message box, then
-   **Attach file** and **Upload from this device**.
-3. Pick the `.smartreg-share` file you saved in step 3.
-4. Add a short note if you like, then press **Send**.
+Every instructor's file goes in one shared folder, so your HoD can collect
+them all in one place.
 
-You can also attach the file to an email instead. Either way works.
+1. Open **Microsoft Teams** and click **Teams** on the left.
+2. Open the **Electrical Engineering** team, then the **Course Registers**
+   channel.
+3. At the top of the channel, click **Shared** (on some versions it is
+   called **Files**).
+4. Open the folder **!! Course Registers, Semester 1, 2026-2027**, then
+   the folder **Smart Registers** inside it.
+5. Click **+ Create or upload** at the top right, then **Files upload**.
+6. Pick the `.smartreg-share` file you saved in step 3, then click
+   **Open**.
+
+You can also drag the file from your folder straight into the **Smart
+Registers** folder in Teams.
+
+Your name is already in the file name, so the HoD can tell whose it is.
+If you upload a newer file later, Teams asks whether to replace the old
+one: choose **Replace**.
 
 ## When to send it again
 
@@ -82,8 +96,9 @@ so there is nothing to tidy up.
 ## Questions
 
 - **Does my HoD see my students' details?** Yes, the same classes,
-  attendance and marks you see. Send the file only to your HoD, and only
-  through school channels such as Teams or your school email.
+  attendance and marks you see. Put the file only in the **Smart
+  Registers** folder in the division's team, never in a chat or on a
+  personal drive.
 - **Can my HoD change my marks?** No. Their copy is read-only.
 - **I clicked the button and nothing happened.** Check that you clicked
   **Show backup options** first, then try again.
