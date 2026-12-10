@@ -71,13 +71,12 @@ them all in one place.
 3. At the top of the channel, click **Shared** (on some versions it is
    called **Files**).
 4. Open the folder **!! Course Registers, Semester 1, 2026-2027**, then
-   the folder **Smart Registers** inside it.
+   the folder **!! Smart Registers Files !!** inside it.
 5. Click **+ Create or upload** at the top right, then **Files upload**.
 6. Pick the `.smartreg-share` file you saved in step 3, then click
    **Open**.
 
-You can also drag the file from your folder straight into the **Smart
-Registers** folder in Teams.
+You can also drag the file from your folder straight into the **!! Smart Registers Files !!** folder in Teams.
 
 Your name is already in the file name, so the HoD can tell whose it is.
 If you upload a newer file later, Teams asks whether to replace the old
@@ -96,8 +95,7 @@ so there is nothing to tidy up.
 ## Questions
 
 - **Does my HoD see my students' details?** Yes, the same classes,
-  attendance and marks you see. Put the file only in the **Smart
-  Registers** folder in the division's team, never in a chat or on a
+  attendance and marks you see. Put the file only in the **!! Smart Registers Files !!** folder in the division's team, never in a chat or on a
   personal drive.
 - **Can my HoD change my marks?** No. Their copy is read-only.
 - **I clicked the button and nothing happened.** Check that you clicked
